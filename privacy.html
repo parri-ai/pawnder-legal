@@ -10,56 +10,90 @@
     h2 { font-size: 18px; margin-top: 28px; }
     .muted { color: #888; font-size: 14px; }
     a { color: #208AEF; }
+    table { border-collapse: collapse; width: 100%; font-size: 14px; }
+    th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #f7f7f7; }
   </style>
 </head>
 <body>
   <p><a href="./index.html">← Documenti legali</a></p>
   <h1>Informativa sulla privacy — HotDogs</h1>
-  <p class="muted">Ultimo aggiornamento: 23 giugno 2026</p>
+  <p class="muted">Ultimo aggiornamento: 5 luglio 2026 · Versione 2</p>
 
-  <p>Questa informativa spiega quali dati personali tratta l'app HotDogs ("l'App") e come.</p>
+  <p>Questa informativa spiega, ai sensi del Regolamento (UE) 2016/679 ("GDPR"), quali dati personali tratta l'app HotDogs ("l'App"), perché, con quali fornitori e quali sono i tuoi diritti.</p>
 
   <h2>1) Titolare del trattamento</h2>
-  <p>Il titolare è <strong>Francesco Parrinello</strong>. Per qualsiasi richiesta sulla privacy puoi scrivere a <strong>f.parrinello87@gmail.com</strong>.</p>
+  <p>Il titolare è <strong>Francesco Parrinello</strong>. Per qualsiasi richiesta sulla privacy puoi scrivere a <strong>f.parrinello87@gmail.com</strong> oppure a <strong>hotdogsapp@proton.me</strong>.</p>
 
   <h2>2) Quali dati raccogliamo</h2>
   <ul>
-    <li><strong>Dati dell'account:</strong> indirizzo email e password (gestita in forma cifrata dal fornitore di autenticazione).</li>
+    <li><strong>Dati dell'account:</strong> indirizzo email e password (quest'ultima gestita in forma cifrata dal fornitore di autenticazione; noi non possiamo mai vederla). Se accedi con Google, riceviamo da Google il tuo nome, l'email e l'eventuale immagine del profilo.</li>
     <li><strong>Profilo dei cani:</strong> nome, razza, peso, età, sesso, pedigree, biografia ed eventuali foto.</li>
-    <li><strong>Posizione:</strong> se attivi il GPS, coordinate approssimative; in alternativa la città inserita a mano. Serve solo a calcolare la distanza con gli altri cani.</li>
+    <li><strong>Posizione:</strong> se concedi il permesso, le coordinate GPS del dispositivo, che salviamo per calcolare la distanza dagli altri cani e per le funzioni della mappa (es. bacheca delle aree). In alternativa, la città che inserisci a mano. Puoi revocare il permesso in ogni momento dalle impostazioni del telefono.</li>
+    <li><strong>Interazioni:</strong> i "mi piace"/"no" (swipe) e i match tra cani.</li>
     <li><strong>Messaggi:</strong> i messaggi scritti nelle chat con gli altri utenti.</li>
-    <li><strong>Dati tecnici minimi</strong> necessari al funzionamento (es. identificativi di sessione).</li>
+    <li><strong>Contenuti della community:</strong> i saluti lasciati nella bacheca delle aree (col nome del tuo cane), e le aree cani o i percorsi che proponi per la mappa.</li>
+    <li><strong>Segnalazioni e blocchi:</strong> se segnali o blocchi un utente (o vieni segnalato), registriamo la segnalazione e il motivo.</li>
+    <li><strong>Notifiche push:</strong> il token tecnico del dispositivo necessario a recapitare le notifiche (es. nuovi match e messaggi).</li>
+    <li><strong>Dati tecnici e di diagnostica:</strong> rapporti sugli errori/crash dell'App (modello di dispositivo, versione del sistema e dell'App, stato al momento dell'errore) e statistiche d'uso in forma aggregata (es. quali schermate vengono aperte), tramite identificativi di installazione. <strong>Non</strong> usiamo l'identificatore pubblicitario (AD_ID).</li>
   </ul>
 
-  <h2>3) Perché trattiamo questi dati</h2>
+  <h2>3) Perché trattiamo questi dati (basi giuridiche)</h2>
   <ul>
-    <li>Per fornirti il servizio (account, cani, match, chat): esecuzione del contratto.</li>
-    <li>Per calcolare la distanza: tuo consenso (permesso posizione), revocabile dalle impostazioni del telefono.</li>
-    <li>Per sicurezza e funzionamento: legittimo interesse.</li>
+    <li><strong>Fornirti il servizio</strong> (account, profili dei cani, match, chat, mappa e community): esecuzione del contratto (art. 6.1.b GDPR).</li>
+    <li><strong>Posizione</strong> per il calcolo della distanza: tuo consenso (art. 6.1.a), revocabile in ogni momento dalle impostazioni del telefono.</li>
+    <li><strong>Notifiche push:</strong> tuo consenso, dato tramite il permesso di sistema e revocabile dalle impostazioni del telefono.</li>
+    <li><strong>Sicurezza, moderazione delle segnalazioni e prevenzione degli abusi:</strong> legittimo interesse (art. 6.1.f) e, dove applicabile, obbligo di legge (art. 6.1.c).</li>
+    <li><strong>Diagnostica dei crash e statistiche d'uso:</strong> legittimo interesse a mantenere l'App funzionante e a migliorarla (art. 6.1.f). Puoi opporti scrivendoci (punto 9).</li>
   </ul>
 
-  <h2>4) Fornitori e dove sono conservati i dati</h2>
-  <p>L'App si appoggia a <strong>Supabase</strong> (autenticazione, database, archiviazione foto), responsabile del trattamento. I dati sono conservati su server di Supabase nell'<strong>Unione Europea</strong>.</p>
+  <h2>4) Fornitori (responsabili del trattamento)</h2>
+  <table>
+    <tr><th>Fornitore</th><th>Cosa fa</th><th>Dove</th></tr>
+    <tr><td><strong>Supabase</strong></td><td>Autenticazione, database (profili, match, chat, community), archiviazione foto</td><td>Server nell'<strong>Unione Europea</strong></td></tr>
+    <tr><td><strong>Google Firebase</strong> (Crashlytics e Analytics)</td><td>Rapporti sui crash e statistiche d'uso aggregate</td><td>Google Ireland Ltd; possibile trasferimento negli <strong>USA</strong> (vedi punto 5)</td></tr>
+    <tr><td><strong>Expo</strong></td><td>Recapito delle notifiche push</td><td><strong>USA</strong> (vedi punto 5)</td></tr>
+    <tr><td><strong>Google Maps</strong></td><td>Visualizzazione della mappa (quando la apri, Google riceve richieste tecniche, incluso l'indirizzo IP)</td><td>Google Ireland Ltd / Google LLC</td></tr>
+    <tr><td><strong>Google Sign-In</strong></td><td>Accesso con account Google, se lo scegli</td><td>Google Ireland Ltd / Google LLC</td></tr>
+  </table>
 
-  <h2>5) Per quanto tempo</h2>
-  <p>Conserviamo i dati finché mantieni l'account. Se elimini l'account, i tuoi dati vengono cancellati (vedi punto 7).</p>
+  <h2>5) Trasferimenti fuori dall'Unione Europea</h2>
+  <p>Alcuni fornitori (Google, Expo) possono trattare dati negli Stati Uniti. In questi casi il trasferimento è protetto dalle garanzie previste dal GDPR: la decisione di adeguatezza <strong>EU–US Data Privacy Framework</strong> e/o le <strong>Clausole Contrattuali Standard</strong> della Commissione Europea.</p>
 
-  <h2>6) Con chi li condividiamo</h2>
-  <p>Alcune informazioni del profilo del cane (nome, foto, razza, ecc.) e la distanza approssimativa sono visibili agli altri utenti, perché è la funzione principale dell'App. <strong>Non vendiamo i tuoi dati.</strong> I messaggi in chat non sono cifrati end-to-end: sono conservati in forma protetta (visibili solo ai due partecipanti tramite regole di sicurezza, su infrastruttura cifrata a riposo) e vi accediamo solo per finalità tecniche, di sicurezza o per obblighi di legge.</p>
+  <h2>6) Per quanto tempo conserviamo i dati</h2>
+  <ul>
+    <li>Finché mantieni l'account. Se lo elimini ("I miei cani" → "Elimina account"), vengono cancellati profili, foto, swipe, match, chat e contenuti collegati.</li>
+    <li>Le copie di sicurezza tecniche (backup) possono conservare i dati per un periodo limitato (fino a circa 30 giorni) prima di essere sovrascritte.</li>
+    <li>Le <strong>segnalazioni</strong> per motivi di sicurezza possono essere conservate fino a 12 mesi anche dopo la cancellazione dell'account, per prevenire abusi e per eventuali obblighi di legge.</li>
+  </ul>
 
-  <h2>7) I tuoi diritti</h2>
-  <p>Hai diritto di accedere, correggere, esportare o cancellare i tuoi dati e di opporti o limitarne il trattamento. Puoi eliminare l'account e i dati dall'App ("I miei cani" → "Elimina account") oppure scrivere a <strong>f.parrinello87@gmail.com</strong>. Puoi inoltre presentare reclamo al Garante per la protezione dei dati personali.</p>
+  <h2>7) Con chi condividiamo i dati</h2>
+  <ul>
+    <li><strong>Altri utenti:</strong> il profilo del cane (nome, foto, razza, ecc.) e la distanza approssimativa sono visibili agli altri utenti — è la funzione principale dell'App. Anche i saluti in bacheca (col nome del cane) e le aree/percorsi che proponi sono visibili alla community.</li>
+    <li><strong>Chat:</strong> i messaggi sono visibili solo ai due partecipanti. Non sono cifrati end-to-end: sono conservati in forma protetta (regole di accesso per riga e cifratura a riposo) e vi accediamo solo per finalità tecniche, di sicurezza o per obblighi di legge.</li>
+    <li><strong>Autorità:</strong> se richiesto dalla legge o per tutelare la sicurezza degli utenti.</li>
+    <li><strong>Non vendiamo i tuoi dati</strong> e non li condividiamo con terzi per finalità di marketing.</li>
+  </ul>
 
-  <h2>8) Minori</h2>
-  <p>L'App non è destinata a minori di 16 anni.</p>
+  <h2>8) Nessuna decisione automatizzata</h2>
+  <p>L'App suggerisce profili e crea match in base ai "mi piace" reciproci e ai filtri che imposti tu. Non prendiamo decisioni automatizzate che producano effetti giuridici o significativi su di te (art. 22 GDPR).</p>
 
-  <h2>9) Pubblicità</h2>
-  <p>Al momento l'App non mostra pubblicità. Se in futuro la introdurremo, aggiorneremo questa informativa e chiederemo il consenso dove richiesto.</p>
+  <h2>9) I tuoi diritti</h2>
+  <p>Hai diritto di <strong>accedere</strong> ai tuoi dati, <strong>rettificarli</strong>, <strong>cancellarli</strong>, ottenerne la <strong>portabilità</strong>, <strong>opporti</strong> al trattamento o chiederne la <strong>limitazione</strong>, e <strong>revocare i consensi</strong> in ogni momento (la revoca non tocca la liceità del trattamento precedente). Puoi eliminare account e dati direttamente dall'App ("I miei cani" → "Elimina account") oppure scrivere a <strong>f.parrinello87@gmail.com</strong>: rispondiamo entro 30 giorni. Puoi inoltre presentare reclamo al <strong>Garante per la protezione dei dati personali</strong> (<a href="https://www.garanteprivacy.it">www.garanteprivacy.it</a>).</p>
 
-  <h2>10) Modifiche</h2>
+  <h2>10) Minori</h2>
+  <p>L'App è riservata ai <strong>maggiori di 18 anni</strong>. Non raccogliamo consapevolmente dati di minori; se dovessimo accorgerci di un account di un minore, lo elimineremo.</p>
+
+  <h2>11) Sicurezza</h2>
+  <p>I dati viaggiano cifrati (HTTPS/TLS) e sono conservati su infrastruttura cifrata a riposo, con regole di accesso a livello di riga: ogni utente può leggere e modificare solo ciò che gli spetta.</p>
+
+  <h2>12) Pubblicità</h2>
+  <p>Al momento l'App <strong>non mostra pubblicità</strong> e non usa l'identificatore pubblicitario. Se in futuro introdurremo annunci, aggiorneremo questa informativa e chiederemo il consenso dove richiesto.</p>
+
+  <h2>13) Modifiche</h2>
   <p>Possiamo aggiornare questa informativa; in caso di modifiche importanti ne daremo avviso nell'App.</p>
 
-  <h2>11) Contatti</h2>
-  <p>Per qualsiasi domanda: <strong>f.parrinello87@gmail.com</strong>.</p>
+  <h2>14) Contatti</h2>
+  <p>Per qualsiasi domanda: <strong>f.parrinello87@gmail.com</strong> oppure <strong>hotdogsapp@proton.me</strong>.</p>
 </body>
 </html>
